@@ -141,7 +141,7 @@ description: "Implementation tasks for Quote of the Day"
   - Use the SC-005 usability target as the before example and the browser-only, built-in-data, zero-request, `localStorage` criterion as the after example.
   - State what convergence confirmed and any remaining gaps; do not report convergence as clean if unresolved work remains.
   - Make the reflection exactly 3-4 sentences and cover both where SDD felt like overhead and where it was useful.
-- [ ] T024 Ensure all required specification artifacts and application files are committed, push the completed work, verify the GitHub repository URL is accessible for submission, and record that URL in root `writeup.md`; include `specs/001-quote-of-the-day/`, `.specify/feature.json`, `.specify/memory/constitution.md`, `index.html`, `styles.css`, `script.js`, `tests/test.html`, and `tests/test.js`.
+- [X] T024 Ensure all required specification artifacts and application files are committed, push the completed work, verify the GitHub repository URL is accessible for submission, and record that URL in root `writeup.md`; include `specs/001-quote-of-the-day/`, `.specify/feature.json`, `.specify/memory/constitution.md`, `index.html`, `styles.css`, `script.js`, `tests/test.html`, and `tests/test.js`.
 
 ---
 
